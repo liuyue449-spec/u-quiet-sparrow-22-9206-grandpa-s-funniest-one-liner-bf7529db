@@ -1,6 +1,8 @@
 # Grandpa's Funniest One-Liner
 
-[![make.fun](https://img.shields.io/badge/make.fun-Grandpa's%20Funniest%20One--Liner-blue)](https://make.fun/c/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db)
+[![make.fun · u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db](https://make.fun/badge/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db)
+[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/liuyue449-spec/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db)
+[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/liuyue449-spec/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db)
 
 Entry for the make.fun competition
 [Grandpa's Funniest One-Liner](https://make.fun/c/u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db):
